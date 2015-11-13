@@ -21,8 +21,8 @@ $ sudo apt-get install open-ssh server
 ```bash
 $ mkdir ~/.ssh
 $ touch ~/.ssh authorized_keys
-$ vim ~/.ssh/authorized_keys
-# Copy in desired public SSH keys.
+# SCP public key to host.
+$ cat your_key.pub >> ~/.ssh/authorized_keys
 ```
 
 # Snapshot VM

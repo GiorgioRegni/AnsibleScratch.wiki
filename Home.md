@@ -12,4 +12,4 @@ Welcome to the AnsibleScratch wiki!
 
 ## CentOS 7
 
-* [[ Base Ubuntu 14.04 VM Build Log | Base Ubuntu 14.04 VM Build Log ]]
+* [[ Base CentOS 7 VM Build Log | Base CentOS 7 VM Build Log ]]

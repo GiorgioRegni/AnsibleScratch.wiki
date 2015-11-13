@@ -19,6 +19,8 @@ $ sudo apt-get install open-ssh server
 # Add Authorized SSH Keys
 
 ```bash
+$ mkdir ~/.ssh
+$ touch ~/.ssh authorized_keys
 $ vim ~/.ssh/authorized_keys
 # Copy in desired public SSH keys.
 ```
